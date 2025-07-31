@@ -1,5 +1,7 @@
 from setuptools import setup, Extension
 
+import utils.transport
+import utils.session
 module = Extension("cstats", sources=["cstats.c"])
 
 setup(
